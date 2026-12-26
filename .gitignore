@@ -1,0 +1,6 @@
+node_modules/
+.claude/
+*.log
+# Foydalanuvchining shaxsiy dona va ovoz fayllari
+app/custom/*
+!app/custom/OQING.txt

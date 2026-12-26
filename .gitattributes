@@ -1,0 +1,6 @@
+* text=auto
+*.bat text eol=crlf
+*.wasm binary
+*.wav binary
+*.png binary
+app/vendor/** -text

@@ -1,0 +1,10 @@
+{
+  "name": "chess-game-review",
+  "version": "1.0.0",
+  "description": "Shaxmat partiyalarini Stockfish bilan baholaydigan lokal Game Review va Analysis ilovasi",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.mjs --open", "test": "node --test" }
+}

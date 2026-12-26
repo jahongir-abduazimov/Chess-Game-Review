@@ -1,0 +1,8 @@
+O'zingizning dona va ovoz fayllaringizni shu papkaga qo'ying, keyin sahifani yangilang (F5).
+
+Donalar: wk wq wr wb wn wp (oq), bk bq br bb bn bp (qora) - .png, .svg yoki .webp
+  masalan: wk.png, bn.png
+Ovozlar: move, capture, castle, check, mate, promote, end, illegal - .mp3, .ogg, .wav yoki .webm
+  masalan: move.mp3, capture.mp3
+
+Fayl qo'yilmaganlari uchun ilovaning o'z donasi va ovozi ishlaydi.
